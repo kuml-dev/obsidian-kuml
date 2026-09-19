@@ -5,7 +5,8 @@
   "main": "main.js",
   "scripts": {
     "dev": "node esbuild.config.mjs",
-    "build": "node esbuild.config.mjs production"
+    "build": "node esbuild.config.mjs production",
+    "audit:osv": "node scripts/osv-audit.mjs"
   },
   "keywords": [
     "obsidian",
@@ -21,11 +22,11 @@
     "@codemirror/state": "^6.5.0",
     "@lezer/highlight": "^1.2.3",
     "@types/node": "^20.14.0",
-    "esbuild": "^0.21.5",
+    "esbuild": "0.28.2",
     "obsidian": "latest",
     "typescript": "^5.4.5"
   },
   "allowScripts": {
-    "esbuild@0.21.5": true
+    "esbuild@0.28.2": true
   }
 }
