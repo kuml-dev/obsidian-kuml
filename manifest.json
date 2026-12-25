@@ -3,7 +3,7 @@
   "name": "kUML Diagrams",
   "version": "0.6.0",
   "minAppVersion": "1.5.3",
-  "description": "Render kUML diagram scripts (UML, C4, SysML 2) as inline SVG with syntax highlighting. Animated SMIL rendering via kuml-animated code fences.",
+  "description": "Render kUML diagram scripts (UML 2, SysML 2, C4, BPMN 2.0, ERM, Service Blueprint) as inline SVG with syntax highlighting. Animated SMIL rendering via kuml-animated code fences.",
   "author": "Irakli Betchvaia",
   "authorUrl": "https://kuml.dev",
   "isDesktopOnly": false

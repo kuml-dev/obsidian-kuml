@@ -23,7 +23,7 @@
     "@lezer/highlight": "^1.2.3",
     "@types/node": "^20.14.0",
     "esbuild": "0.28.2",
-    "obsidian": "latest",
+    "obsidian": "^1.16.0",
     "typescript": "^5.4.5"
   },
   "allowScripts": {
